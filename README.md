@@ -3,7 +3,7 @@
 Estudante de Engenharia de Software (UNP) e Gestão da TI (Anhanguera), focado em cibersegurança.
 
 - Estudando agora: fundamentos de redes e Linux no TryHackMe
-- Projetos: sistema de folha de pagamento em Java
+- Projetos: analisador de logs em Python (em andamento)
 - Write-ups: repositório tryhackme-writeups
 - Parnamirim, RN
 
