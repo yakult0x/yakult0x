@@ -3,7 +3,7 @@
 Estudante de Engenharia de Software (UNP) e Gestão da TI (Anhanguera), focado em cibersegurança.
 
 - Estudando agora: fundamentos de redes e Linux no TryHackMe
-- Projetos: analisador de logs em Python (em andamento)
+- Projetos: [analisador de logs em Python](https://github.com/yakult0x/analisador-de-logs)
 - Write-ups: repositório tryhackme-writeups
 - Parnamirim, RN
 
